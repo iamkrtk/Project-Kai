@@ -1,0 +1,1 @@
+export function modelRequest(model,prompt,allowedModels) { if(!allowedModels.includes(model)) throw new Error('Unsupported model'); if(typeof prompt!=='string'||!prompt.trim()) throw new Error('Empty prompt'); return {model,prompt}; }
